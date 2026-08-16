@@ -1,0 +1,19 @@
+{
+  "application": {
+    "name": "Hierarchy Explorer",
+    "configurationVersion": 2
+  },
+  "administration": {
+    "defaultSubgroupTypeColor": "#9CA3AF",
+    "subgroupTypes": [
+      { "value": "Policy", "color": "#8A1538" },
+      { "value": "Standard", "color": "#A29475" },
+      { "value": "Framework", "color": "#0F4C5C" },
+      { "value": "Guideline", "color": "#2A9D8F" },
+      { "value": "Law", "color": "#5B4B8A" },
+      { "value": "Regulation", "color": "#D97706" },
+      { "value": "Strategy", "color": "#3A7D44" },
+      { "value": "Other", "color": "#6B7280" }
+    ]
+  }
+}

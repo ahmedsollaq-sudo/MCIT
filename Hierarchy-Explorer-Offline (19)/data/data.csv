@@ -1,0 +1,49 @@
+Group Name,Subgroup Code,Subgroup Name,Subgroup Type,Subgroup Description,Local Attachment Link
+Data Governance & Management,NPC,National Data Policy V1.0,Policy,"National policy governing data management.
+This description demonstrates multiple lines.",attachments/math-stats-ai-v11.pdf
+Data Governance & Management,NCSA,National Data Classification Policy,Policy,Requirements for classifying government data,attachments/data-classification-policy.pdf
+Data Governance & Management,NPC,Open Data Policy,Policy,so description,attachments/data-classification-policy.pdf
+Data Governance & Management,NCSA,National Data Classification Policy,Policy,so description,attachments/data-classification-policy.pdf
+Data Governance & Management,NPC,National Data Standards V1.0,Standard,so description,attachments/data-classification-policy.pdf
+Data Governance & Management,NPC,National Data Management Guidelines,Guideline,so description,attachments/data-classification-policy.pdf
+Data Governance & Management,NCSA,National Information      Assurance Standard (2023),Standard,so description,attachments/data-classification-policy.pdf
+Cloud Computing,MCIT,Cloud First Policy V1.0.0,Policy,Government cloud adoption policy,attachments/cloud-first-policy.pdf
+Cloud Computing,CRA,Cloud Policy Framework,Framework,"Regulatory cloud framework, including compliance requirements",attachments/cloud-policy-framework.pdf
+Cloud Computing,NCSA,Strategic Guideline for Cloud Resiliency,Guideline,so description,attachments/cloud-policy-framework.pdf
+Emerging Tech & Artificial Intelligence,State,AI Committee Cabinet Decision No. 10/2021,Law,so description,attachments/cloud-policy-framework.pdf
+Emerging Tech & Artificial Intelligence,MCIT,National Artificial Intelligence Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Emerging Tech & Artificial Intelligence,MCIT,Regulatory Sandbox Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Emerging Tech & Artificial Intelligence,MCIT,Internet of Things Adoption Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Emerging Tech & Artificial Intelligence,MCIT,Principles & Guidelines for Ethical Use of AI,Guideline,so description,attachments/cloud-policy-framework.pdf
+Digital Services & Experience,CGB,Government Services  Standards Guide,Guideline,so description,attachments/cloud-policy-framework.pdf
+Digital Services & Experience,MCIT,Government Website & e- Services Framework V2.0.1,Framework,so description,attachments/cloud-policy-framework.pdf
+Digital Services & Experience,MCIT,Government Mobile Services Framework V1.0.1,Framework,so description,attachments/cloud-policy-framework.pdf
+Digital Services & Experience,MCIT,Digital Services Reference  Architecture,Standard,so description,attachments/cloud-policy-framework.pdf
+Digital Services & Experience,MCIT,Government Backup  Guidelines,Guideline,,
+Skills & Government Workforce,MCIT,Lifelong Learning for Digital Skills Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Skills & Government Workforce,CGB,Competency and training standards,Standard,so description,attachments/cloud-policy-framework.pdf
+Skills & Government Workforce,CGB,Civil Service Valuescompetency Framework,Framework,so description,attachments/cloud-policy-framework.pdf
+Skills & Government Workforce,MCIT,Digital Skills Framework (DSF),Framework,so description,attachments/cloud-policy-framework.pdf
+Accessibility & Digital Inclusion,MCIT,National ICT / e-Accessibility Policy V1.0,Policy,so description,attachments/cloud-policy-framework.pdf
+Accessibility & Digital Inclusion,MCIT,E-Participation Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Accessibility & Digital Inclusion,MCIT,National Digital Inclusion Policy,Policy,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,Personal Data Protection Law,Law,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,Cybercrime Prevention Law No. 14 of 2014,Law,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,National Information Security     Compliance Framework,Framework,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,Qatar 2022 Cyber Security Framework,Framework,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,National Framework for Cyber Incident Management,Standard,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,National Framework for Cyber Crisis Management,Standard,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,National Information Security Standard,Standard,so description,attachments/cloud-policy-framework.pdf
+Cybersecurity,NCSA,Cyber Security Guideline,Guideline,,
+Interoperability & Architecture,MCIT,Minimum Required Internal IT Polices for Entities,Policy,so description,attachments/cloud-policy-framework.pdf
+Interoperability & Architecture,MCIT,(GEA) Government Enterprise Architecture Framework,Framework,so description,attachments/cloud-policy-framework.pdf
+Interoperability & Architecture,MCIT,Gov't Website & e-Services Framework,Framework,so description,attachments/cloud-policy-framework.pdf
+Procurement & ICT Investment ,State,Law No. 24 of 2015 – Tenders & Auctions,Law,so description,attachments/cloud-policy-framework.pdf
+Procurement & ICT Investment ,MOF,National-product / local-value      procurement requirements,Law,so description,attachments/cloud-policy-framework.pdf
+Procurement & ICT Investment ,MOF,Decision No. 16 of 2019,Law,so description,attachments/cloud-policy-framework.pdf
+Procurement & ICT Investment ,MOF,Government Framework Agreements,Framework,so description,attachments/cloud-policy-framework.pdf
+Digital Identity & Trust,State,Law No. 16 of 2010 Electronic - Transactions & Commerce Law,Law,,
+Digital Identity & Trust,State,Electronic Signature provisionsDecree No. 16 of 2010,Law,,
+Digital Identity & Trust,MCIT,Qatar e-Authentication Framework (2018),Framework,,
+Digital Identity & Trust,CRA,Qatar Trust Services Framework Technical Specifications,Framework,,
+Digital Identity & Trust,CRA,Guidelines on Trusted List Interpretation,Guideline,,
