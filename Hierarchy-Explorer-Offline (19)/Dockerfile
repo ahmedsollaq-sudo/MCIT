@@ -4,6 +4,6 @@ WORKDIR /app
 
 COPY . /app
 
-EXPOSE 8765
+EXPOSE 8080
 
 CMD ["python", "server.py"]
