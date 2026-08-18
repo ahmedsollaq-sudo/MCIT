@@ -326,4 +326,4 @@ class Handler(SimpleHTTPRequestHandler):
 if __name__ == "__main__":
     os.chdir(ROOT)
     print("Hierarchy Explorer running at http://localhost:8765")
-    ThreadingHTTPServer(("127.0.0.1", 8765), Handler).serve_forever()
+    ThreadingHTTPServer(("0.0.0.0", 8765), Handler).serve_forever()
