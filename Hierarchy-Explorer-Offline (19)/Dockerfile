@@ -1,9 +1,13 @@
-FROM python:3.11-slim
+FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    HOST=0.0.0.0 \
+    PORT=8766
 
 WORKDIR /app
-
 COPY . /app
 
-EXPOSE 8080
+EXPOSE 8766
 
 CMD ["python", "server.py"]

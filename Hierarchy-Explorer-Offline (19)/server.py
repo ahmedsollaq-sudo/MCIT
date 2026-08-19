@@ -15,6 +15,8 @@ LOCK = threading.Lock()
 MAX_BODY = 1024 * 1024
 MAX_ATTACHMENT = 100 * 1024 * 1024
 CSV_HEADER = ["Group Name", "Subgroup Code", "Subgroup Name", "Subgroup Type", "Subgroup Description", "Local Attachment Link"]
+SERVER_HOST = os.environ.get("HOST", "0.0.0.0")
+SERVER_PORT = int(os.environ.get("PORT", "8766"))
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -325,5 +327,6 @@ class Handler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     os.chdir(ROOT)
-    print("Hierarchy Explorer running at http://localhost:8080")
-    ThreadingHTTPServer(("0.0.0.0", 8765), Handler).serve_forever()
+    display_host = "localhost" if SERVER_HOST in {"0.0.0.0", "127.0.0.1"} else SERVER_HOST
+    print(f"Hierarchy Explorer running at http://{display_host}:{SERVER_PORT}", flush=True)
+    ThreadingHTTPServer((SERVER_HOST, SERVER_PORT), Handler).serve_forever()

@@ -1,0 +1,16 @@
+services:
+  hierarchy-explorer:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hierarchy-explorer
+    ports:
+      - "8080:8766"
+    volumes:
+      - ./data:/app/data
+      - ./attachments:/app/attachments
+      - ./config:/app/config
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8766
+    restart: unless-stopped
